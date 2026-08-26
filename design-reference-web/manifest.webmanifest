@@ -1,0 +1,17 @@
+{
+  "name": "Mầm Ơi! — Cùng con vui học lớp 1",
+  "short_name": "Mầm Ơi!",
+  "lang": "vi",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff9ef",
+  "theme_color": "#6558d7",
+  "icons": [
+    {
+      "src": "../assets/mam-mascot.png",
+      "sizes": "1230x1278",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#6558d7" />
+    <meta
+      name="description"
+      content="Mầm Ơi! — người bạn đồng hành lớp 1 theo bộ sách Kết nối tri thức với cuộc sống."
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="../assets/mam-mascot.png" />
+    <title>Mầm Ơi! — Cùng con vui học lớp 1</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="side-rail" aria-label="Điều hướng chính">
+        <a class="brand" href="#home" data-view-link="home" aria-label="Mầm Ơi, về trang chủ">
+          <span class="brand-mark" aria-hidden="true">
+            <span class="brand-leaf brand-leaf-left"></span>
+            <span class="brand-leaf brand-leaf-right"></span>
+          </span>
+          <span>Mầm Ơi!</span>
+        </a>
+
+        <nav class="rail-nav">
+          <button class="nav-item active" type="button" data-view="home">
+            <span class="nav-icon" aria-hidden="true">⌂</span>
+            <span>Hôm nay</span>
+          </button>
+          <button class="nav-item" type="button" data-view="journey">
+            <span class="nav-icon" aria-hidden="true">✦</span>
+            <span>Hành trình</span>
+          </button>
+          <button class="nav-item" type="button" data-view="garden">
+            <span class="nav-icon" aria-hidden="true">♧</span>
+            <span>Vườn của bé</span>
+          </button>
+          <button class="nav-item" type="button" data-view="parent">
+            <span class="nav-icon" aria-hidden="true">♡</span>
+            <span>Góc ba mẹ</span>
+          </button>
+        </nav>
+
+        <div class="rail-spacer"></div>
+        <div class="book-chip">
+          <span class="book-chip-icon" aria-hidden="true">📘</span>
+          <div>
+            <strong>Kết nối tri thức</strong>
+            <span>Tuần 3 · Lớp 1</span>
+          </div>
+          <button type="button" data-view="parent" aria-label="Đổi tuần học">›</button>
+        </div>
+        <p class="rail-note">Mỗi ngày một chút,<br />mỗi ngày thêm tự tin.</p>
+      </aside>
+
+      <header class="mobile-header">
+        <a class="brand" href="#home" data-view-link="home">
+          <span class="brand-mark" aria-hidden="true">
+            <span class="brand-leaf brand-leaf-left"></span>
+            <span class="brand-leaf brand-leaf-right"></span>
+          </span>
+          <span>Mầm Ơi!</span>
+        </a>
+        <button class="profile-button" type="button" data-view="parent" aria-label="Mở hồ sơ của Bông">
+          <span>B</span>
+          <i aria-hidden="true"></i>
+        </button>
+      </header>
+
+      <main class="main-content">
+        <section class="view active" id="home" data-view-panel="home" aria-labelledby="home-title">
+          <div class="page-heading home-heading">
+            <div>
+              <p class="eyebrow"><span aria-hidden="true">☀</span> Thứ Tư, 26 tháng 8</p>
+              <h1 id="home-title">Chào buổi sáng, Bông!</h1>
+              <p>Hôm nay mình cùng gieo thêm một hạt kiến thức nhé.</p>
+            </div>
+            <div class="streak-pill" aria-label="Bé đã học 4 ngày liên tiếp">
+              <span aria-hidden="true">🔥</span>
+              <strong>4</strong>
+              <span>ngày</span>
+            </div>
+          </div>
+
+          <article class="hero-card">
+            <div class="hero-sun" aria-hidden="true"></div>
+            <span class="hero-cloud cloud-one" aria-hidden="true"></span>
+            <span class="hero-cloud cloud-two" aria-hidden="true"></span>
+            <div class="hero-copy">
+              <span class="hero-kicker">Hành trình hôm nay</span>
+              <h2>12 phút để<br />mở khóa khu vườn!</h2>
+              <p><strong>3 hoạt động</strong> · Tiếng Việt, Toán và tự lập</p>
+              <button class="primary-button hero-button" type="button" data-start-session="0">
+                <span class="play-dot" aria-hidden="true">▶</span>
+                Bắt đầu thôi
+              </button>
+            </div>
+            <img class="hero-mascot" src="../assets/mam-mascot.png" alt="Linh vật Mầm vui vẻ cầm bút chào bé" />
+            <div class="hero-progress" aria-label="Đã hoàn thành 3 trong 5 ngày của tuần">
+              <svg viewBox="0 0 48 48" role="img" aria-hidden="true">
+                <circle cx="24" cy="24" r="19"></circle>
+                <circle class="progress-value" cx="24" cy="24" r="19"></circle>
+              </svg>
+              <span><strong id="week-progress-value">3/5</strong><small>ngày</small></span>
+            </div>
+          </article>
+
+          <div class="section-title-row">
+            <div>
+              <span class="mini-label">BÀI HỌC HÔM NAY</span>
+              <h2>Ba trạm khám phá</h2>
+            </div>
+            <button class="text-button" type="button" data-view="journey">Xem hành trình <span>›</span></button>
+          </div>
+
+          <div class="activity-grid">
+            <article class="activity-card activity-violet">
+              <div class="activity-topline">
+                <span class="subject-icon" aria-hidden="true">Aa</span>
+                <span class="duration-chip">4 phút</span>
+              </div>
+              <span class="subject-name">TIẾNG VIỆT</span>
+              <h3>Đôi tai tinh</h3>
+              <p>Nghe và tìm tiếng bắt đầu bằng âm đã học.</p>
+              <div class="card-footer">
+                <div class="skill-dots" aria-label="Mức 2 trên 3">
+                  <i></i><i></i><i class="empty"></i>
+                </div>
+                <button type="button" data-start-session="0" aria-label="Bắt đầu trò Đôi tai tinh">›</button>
+              </div>
+            </article>
+
+            <article class="activity-card activity-coral">
+              <div class="activity-topline">
+                <span class="subject-icon" aria-hidden="true">123</span>
+                <span class="duration-chip">4 phút</span>
+              </div>
+              <span class="subject-name">TOÁN HỌC</span>
+              <h3>Đếm thật khéo</h3>
+              <p>Đếm đồ dùng học tập trong phạm vi 10.</p>
+              <div class="card-footer">
+                <div class="skill-dots" aria-label="Mức 2 trên 3">
+                  <i></i><i></i><i class="empty"></i>
+                </div>
+                <button type="button" data-start-session="1" aria-label="Bắt đầu trò Đếm thật khéo">›</button>
+              </div>
+            </article>
+
+            <article class="activity-card activity-mint">
+              <div class="activity-topline">
+                <span class="subject-icon" aria-hidden="true">✓</span>
+                <span class="duration-chip">4 phút</span>
+              </div>
+              <span class="subject-name">EM TỰ LẬP</span>
+              <h3>Cặp sách gọn gàng</h3>
+              <p>Chọn đúng đồ dùng cần mang tới lớp.</p>
+              <div class="card-footer">
+                <div class="skill-dots" aria-label="Mức 1 trên 3">
+                  <i></i><i class="empty"></i><i class="empty"></i>
+                </div>
+                <button type="button" data-start-session="2" aria-label="Bắt đầu trò Cặp sách gọn gàng">›</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="home-lower-grid">
+            <article class="week-card">
+              <div class="week-card-header">
+                <div>
+                  <span class="mini-label">NHỊP HỌC TUẦN NÀY</span>
+                  <h2>Bông đang rất đều đặn</h2>
+                </div>
+                <span class="leaf-count"><span aria-hidden="true">❧</span> 17</span>
+              </div>
+              <div class="day-row" aria-label="Tiến độ học trong tuần">
+                <div class="day complete"><span>✓</span><small>T2</small></div>
+                <div class="day complete"><span>✓</span><small>T3</small></div>
+                <div class="day today"><span>4</span><small>T4</small></div>
+                <div class="day"><span>5</span><small>T5</small></div>
+                <div class="day"><span>6</span><small>T6</small></div>
+              </div>
+            </article>
+
+            <button class="garden-teaser" type="button" data-view="garden">
+              <span class="garden-copy">
+                <span class="mini-label">KHU VƯỜN CỦA BÔNG</span>
+                <strong>Một nụ hoa sắp nở!</strong>
+                <span>Hoàn thành hôm nay để chăm cây.</span>
+              </span>
+              <span class="plant-pot" aria-hidden="true"><i></i><b></b></span>
+              <span class="teaser-arrow" aria-hidden="true">›</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="view" id="journey" data-view-panel="journey" aria-labelledby="journey-title" hidden>
+          <div class="page-heading compact-heading">
+            <div>
+              <p class="eyebrow"><span aria-hidden="true">✦</span> Hành trình hôm nay</p>
+              <h1 id="journey-title">Ba trạm khám phá</h1>
+              <p>Hoàn thành từng trạm, Mầm sẽ tặng bé một hạt nắng.</p>
+            </div>
+            <div class="seed-score"><span aria-hidden="true">✹</span><strong id="seed-score">0</strong><small>/ 3</small></div>
+          </div>
+
+          <div class="journey-layout">
+            <div class="journey-map" aria-label="Danh sách hoạt động hôm nay">
+              <div class="map-line" aria-hidden="true"></div>
+              <article class="map-stop current" data-map-stop="0">
+                <div class="stop-number"><span>1</span></div>
+                <div class="stop-card">
+                  <span class="stop-subject">TIẾNG VIỆT · 4 PHÚT</span>
+                  <h2>Đôi tai tinh</h2>
+                  <p>Nhận ra âm đầu qua những đồ vật quen thuộc.</p>
+                  <button type="button" data-start-session="0">Chơi ngay <span>▶</span></button>
+                </div>
+              </article>
+              <article class="map-stop" data-map-stop="1">
+                <div class="stop-number"><span>2</span></div>
+                <div class="stop-card">
+                  <span class="stop-subject">TOÁN HỌC · 4 PHÚT</span>
+                  <h2>Đếm thật khéo</h2>
+                  <p>Ghép số lượng đồ vật với con số phù hợp.</p>
+                  <button type="button" data-start-session="1">Chơi ngay <span>▶</span></button>
+                </div>
+              </article>
+              <article class="map-stop" data-map-stop="2">
+                <div class="stop-number"><span>3</span></div>
+                <div class="stop-card">
+                  <span class="stop-subject">EM TỰ LẬP · 4 PHÚT</span>
+                  <h2>Cặp sách gọn gàng</h2>
+                  <p>Nhận biết đồ dùng cần thiết cho một ngày tới lớp.</p>
+                  <button type="button" data-start-session="2">Chơi ngay <span>▶</span></button>
+                </div>
+              </article>
+            </div>
+
+            <aside class="journey-tip">
+              <img src="../assets/mam-mascot.png" alt="Mầm đang động viên bé" />
+              <div>
+                <span>MẦM NHẮN BÉ</span>
+                <p>Không cần làm thật nhanh. Mình nghe kỹ, nhìn kỹ và thử từng bước nhé!</p>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="view" id="lesson" data-view-panel="lesson" aria-labelledby="lesson-title" hidden>
+          <div class="lesson-header">
+            <button class="circle-button" type="button" data-view="journey" aria-label="Quay lại hành trình">←</button>
+            <div class="lesson-progress" aria-label="Tiến độ buổi học">
+              <i class="active"></i><i></i><i></i>
+            </div>
+            <button class="circle-button sound-toggle" type="button" id="sound-toggle" aria-label="Bật hoặc tắt âm thanh">♪</button>
+          </div>
+          <div id="game-card" class="game-card" aria-live="polite"></div>
+        </section>
+
+        <section class="view" id="garden" data-view-panel="garden" aria-labelledby="garden-title" hidden>
+          <div class="page-heading compact-heading garden-heading">
+            <div>
+              <p class="eyebrow"><span aria-hidden="true">❧</span> Thành quả của Bông</p>
+              <h1 id="garden-title">Khu vườn tí hon</h1>
+              <p>Mỗi điều bé làm được sẽ giúp khu vườn lớn lên.</p>
+            </div>
+            <div class="garden-level"><span>Cấp</span><strong>3</strong></div>
+          </div>
+
+          <article class="garden-scene">
+            <div class="garden-sky">
+              <span class="scene-cloud scene-cloud-one"></span>
+              <span class="scene-cloud scene-cloud-two"></span>
+              <span class="scene-sun">✦</span>
+              <div class="garden-message">
+                <span>KHU VƯỜN ĐANG LỚN</span>
+                <h2>17 hạt nắng đã gieo</h2>
+                <p>Thêm 3 hạt nữa để cây cầu vồng nở hoa.</p>
+                <div class="garden-meter"><i></i></div>
+              </div>
+              <img src="../assets/mam-mascot.png" alt="Mầm đang vui chơi trong khu vườn" />
+            </div>
+            <div class="garden-ground" aria-hidden="true">
+              <span class="flower flower-one">✿</span>
+              <span class="flower flower-two">✿</span>
+              <span class="flower flower-three">✿</span>
+              <span class="tree"><i></i><b></b></span>
+              <span class="tiny-sprout sprout-one">❧</span>
+              <span class="tiny-sprout sprout-two">❧</span>
+            </div>
+          </article>
+
+          <div class="section-title-row badge-title-row">
+            <div>
+              <span class="mini-label">HUY HIỆU CỦA BÉ</span>
+              <h2>Những điều Bông làm được</h2>
+            </div>
+            <span class="badge-count">4 / 12</span>
+          </div>
+
+          <div class="badge-grid">
+            <article class="badge-card earned"><span>👂</span><strong>Đôi tai tinh</strong><small>Nghe âm thật giỏi</small></article>
+            <article class="badge-card earned"><span>🔢</span><strong>Nhà đếm học</strong><small>Đếm đến 10</small></article>
+            <article class="badge-card earned"><span>🎒</span><strong>Bé tự lập</strong><small>Tự xếp cặp sách</small></article>
+            <article class="badge-card earned"><span>🌱</span><strong>Bạn của cây</strong><small>Biết chăm cây</small></article>
+            <article class="badge-card locked"><span>🔒</span><strong>Người kể chuyện</strong><small>Cần thêm 2 hạt nắng</small></article>
+            <article class="badge-card locked"><span>🔒</span><strong>Đồng hồ tí hon</strong><small>Sẽ mở ở học kì 2</small></article>
+          </div>
+        </section>
+
+        <section class="view" id="parent" data-view-panel="parent" aria-labelledby="parent-title" hidden>
+          <div class="page-heading compact-heading parent-heading">
+            <div>
+              <p class="eyebrow"><span aria-hidden="true">♡</span> Góc dành cho người lớn</p>
+              <h1 id="parent-title">Chào ba mẹ của Bông</h1>
+              <p>Một cái nhìn vừa đủ để đồng hành mà không gây áp lực cho con.</p>
+            </div>
+            <span class="parent-lock">🔒 Chế độ ba mẹ</span>
+          </div>
+
+          <article class="sync-card">
+            <div class="sync-icon" aria-hidden="true">📘</div>
+            <div class="sync-copy">
+              <span>ĐANG ĐỒNG BỘ NỘI DUNG</span>
+              <h2>Kết nối tri thức với cuộc sống</h2>
+              <p>Lớp 1 · Tuần 3 · Bé đang học đúng tiến độ</p>
+            </div>
+            <label class="week-select-label">
+              <span>Tuần học</span>
+              <select id="week-select" aria-label="Chọn tuần học">
+                <option>Tuần 1</option>
+                <option>Tuần 2</option>
+                <option selected>Tuần 3</option>
+                <option>Tuần 4</option>
+              </select>
+            </label>
+          </article>
+
+          <div class="parent-summary-grid">
+            <article class="summary-card">
+              <span class="summary-icon violet">✦</span>
+              <div><span>Thời gian học</span><strong>38 phút</strong><small>Tuần này</small></div>
+            </article>
+            <article class="summary-card">
+              <span class="summary-icon coral">✓</span>
+              <div><span>Hoạt động</span><strong>12 bài</strong><small>9 bài độc lập</small></div>
+            </article>
+            <article class="summary-card">
+              <span class="summary-icon mint">↗</span>
+              <div><span>Nhịp tiến bộ</span><strong>Đều đặn</strong><small>Không cần tăng thời lượng</small></div>
+            </article>
+          </div>
+
+          <div class="parent-content-grid">
+            <article class="progress-card">
+              <div class="card-heading">
+                <div><span class="mini-label">KĨ NĂNG TUẦN NÀY</span><h2>Bông đang tiến bộ ra sao?</h2></div>
+                <span class="status-date">Cập nhật hôm nay</span>
+              </div>
+              <div class="skill-row">
+                <div class="skill-info"><span class="skill-avatar violet">Aa</span><div><strong>Phân biệt âm đầu</strong><small>Làm được khi có gợi ý</small></div></div>
+                <div class="skill-bar"><i style="--value: 72%"></i></div><span class="skill-value">72%</span>
+              </div>
+              <div class="skill-row">
+                <div class="skill-info"><span class="skill-avatar coral">123</span><div><strong>Đếm trong phạm vi 10</strong><small>Đã làm được độc lập</small></div></div>
+                <div class="skill-bar"><i style="--value: 88%"></i></div><span class="skill-value">88%</span>
+              </div>
+              <div class="skill-row">
+                <div class="skill-info"><span class="skill-avatar mint">✓</span><div><strong>Tự chuẩn bị đồ dùng</strong><small>Đang làm quen</small></div></div>
+                <div class="skill-bar"><i style="--value: 54%"></i></div><span class="skill-value">54%</span>
+              </div>
+            </article>
+
+            <aside class="parent-tip-card">
+              <span class="tip-label">GỢI Ý 5 PHÚT TỐI NAY</span>
+              <div class="tip-illustration" aria-hidden="true">🎒</div>
+              <h2>Cùng con xếp cặp</h2>
+              <p>Để con tự chọn ba đồ dùng cần mang ngày mai. Ba mẹ chỉ gợi ý nếu con quên.</p>
+              <div class="tip-benefit"><span>Vì sao?</span><p>Giúp con nhớ lâu hơn và hình thành tính tự lập.</p></div>
+            </aside>
+          </div>
+
+          <div class="parent-principle">
+            <span aria-hidden="true">💛</span>
+            <p><strong>Mầm Ơi! không chấm điểm hay xếp hạng trẻ.</strong> Báo cáo chỉ giúp ba mẹ nhận ra thời điểm con cần được khích lệ hoặc hỗ trợ.</p>
+          </div>
+        </section>
+      </main>
+
+      <nav class="bottom-nav" aria-label="Điều hướng trên điện thoại">
+        <button class="nav-item active" type="button" data-view="home"><span class="nav-icon">⌂</span><span>Hôm nay</span></button>
+        <button class="nav-item" type="button" data-view="journey"><span class="nav-icon">✦</span><span>Hành trình</span></button>
+        <button class="nav-item" type="button" data-view="garden"><span class="nav-icon">♧</span><span>Khu vườn</span></button>
+        <button class="nav-item" type="button" data-view="parent"><span class="nav-icon">♡</span><span>Ba mẹ</span></button>
+      </nav>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+
+  </body>
+</html>
